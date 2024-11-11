@@ -1,4 +1,4 @@
-![database schema photo](https://cdn.discordapp.com/attachments/1303108078983712768/1303467445754789988/Screenshot_2024-11-05_at_16.13.56.png?ex=672c84e8&is=672b3368&hm=9b664b5ad135acf864d5092ab11cc417e562f4c8171e8462abf00c35a82b404d&)
+![database schema photo](https://cdn.discordapp.com/attachments/1303108078983712768/1305567495922389032/Screenshot_2024-11-07_at_14.31.07.png?ex=67337ffb&is=67322e7b&hm=eb43f4902001dff52ca1214fe4d39e410c8b133d3273aed0c76b16d89fff49a0&)
 
 
 # **Project Overview**
